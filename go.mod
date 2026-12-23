@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/fatih/color v1.19.0
-	github.com/k0kubun/pp/v3 v3.5.5
+	github.com/k0kubun/pp/v3 v3.5.6
 	github.com/lmittmann/tint v1.2.1
 	github.com/mattn/go-isatty v0.0.24
 	github.com/samber/slog-formatter v1.3.0
